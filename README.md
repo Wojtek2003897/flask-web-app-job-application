@@ -15,6 +15,7 @@ A lightweight web application built with Flask that allows users to submit perso
 ## Tech Stack
 
 * **Backend:** Python, Flask
+* **Frontend:** HTML, Bootstrap 5
 * **Database:** SQLite with Flask-SQLAlchemy
 * **Email Service:** Flask-Mail (SMTP via Gmail)
 
